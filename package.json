@@ -1,0 +1,67 @@
+{
+  "name": "@typescript-eslint/eslint-plugin",
+  "version": "8.71.0",
+  "description": "TypeScript plugin for ESLint",
+  "files": [
+    "dist",
+    "!**/*.js.map",
+    "!**/*.tsbuildinfo",
+    "index.d.ts",
+    "raw-plugin.d.ts",
+    "rules.d.ts"
+  ],
+  "type": "commonjs",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json",
+    "./use-at-your-own-risk/rules": {
+      "types": "./rules.d.ts",
+      "default": "./dist/rules/index.js"
+    },
+    "./use-at-your-own-risk/raw-plugin": {
+      "types": "./raw-plugin.d.ts",
+      "default": "./dist/raw-plugin.js"
+    }
+  },
+  "engines": {
+    "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/typescript-eslint/typescript-eslint.git",
+    "directory": "packages/eslint-plugin"
+  },
+  "bugs": {
+    "url": "https://github.com/typescript-eslint/typescript-eslint/issues"
+  },
+  "homepage": "https://typescript-eslint.io/packages/eslint-plugin",
+  "license": "MIT",
+  "keywords": [
+    "eslint",
+    "eslintplugin",
+    "eslint-plugin",
+    "typescript"
+  ],
+  "dependencies": {
+    "@eslint-community/regexpp": "^4.12.2",
+    "@typescript-eslint/scope-manager": "8.71.0",
+    "@typescript-eslint/type-utils": "8.71.0",
+    "@typescript-eslint/utils": "8.71.0",
+    "@typescript-eslint/visitor-keys": "8.71.0",
+    "ignore": "^7.0.5",
+    "natural-compare": "^1.4.0",
+    "ts-api-utils": "^2.5.0"
+  },
+  "peerDependencies": {
+    "@typescript-eslint/parser": "^8.71.0",
+    "eslint": "^8.57.0 || ^9.0.0 || ^10.0.0",
+    "typescript": ">=4.8.4 <6.1.0"
+  },
+  "funding": {
+    "type": "opencollective",
+    "url": "https://opencollective.com/typescript-eslint"
+  }
+}
